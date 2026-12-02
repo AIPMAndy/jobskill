@@ -434,7 +434,7 @@ docker run -p 3000:3000   -e ANTHROPIC_API_KEY=your_key   -v ./data:/app/data   
 - 📸 提供截图/视频
 - 💡 提出设计建议
 
-[设计规范](docs/design.md)
+[提交设计建议](https://github.com/AIPMAndy/jobskill/issues)
 
 </td>
 <td width="33%">
@@ -445,7 +445,7 @@ docker run -p 3000:3000   -e ANTHROPIC_API_KEY=your_key   -v ./data:/app/data   
 - 📝 写使用教程
 - 💬 回答社区问题
 
-[推广素材](docs/marketing.md)
+[推广指南](docs/MARKETING_GUIDE.md)
 
 </td>
 </tr>
