@@ -480,7 +480,7 @@ docker run -p 3000:3000   -e ANTHROPIC_API_KEY=your_key   -v ./data:/app/data   
 - 🐦 [Twitter/X](https://twitter.com/AIPMAndy) - 产品更新、求职技巧
 - 💼 [LinkedIn](https://linkedin.com/in/aipmAndy) - 职业发展内容
 - 📺 [YouTube](https://youtube.com/@AIPMAndy) - 视频教程
-- 💬 微信群 - 扫码加入（见下方）
+- 💬 微信联系：微信 AIPMAndy
 
 </td>
 </tr>
@@ -490,9 +490,7 @@ docker run -p 3000:3000   -e ANTHROPIC_API_KEY=your_key   -v ./data:/app/data   
 
 ### 微信交流群
 
-<img src="https://via.placeholder.com/200x200/1a1a1a/ffffff?text=WeChat+QR" width="200" />
-
-*扫码添加，备注「JobSkill」*
+微信 AIPMAndy（备注「JobSkill」）
 
 </div>
 
