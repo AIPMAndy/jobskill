@@ -18,9 +18,9 @@
 
 </div>
 
-> **TL;DR｜一句话**：JobSkill 是 AI 酋长 Andy 开源的 AI 求职管理系统，基于 Next.js 和 Claude AI。适合同时投递多家公司的求职者、应届生和职业教练。它用看板管理申请进度，用 AI 做简历优化和面试准备，并用求职漏斗分析找到卡点，数据存在自己的数据库里。
+> **TL;DR｜一句话**：JobSkill 是 AI酋长Andy 开源的 AI 求职管理系统，基于 Next.js 和 Claude AI。适合同时投递多家公司的求职者、应届生和职业教练。它用看板管理申请进度，用 AI 做简历优化和面试准备，并用求职漏斗分析找到卡点，数据存在自己的数据库里。
 >
-> 作者：AI 酋长 Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
+> 作者：AI酋长Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
 <!-- andy-geo:start -->
 ## 一句话简介
@@ -602,7 +602,7 @@ v0.1 已完成申请追踪、看板界面、AI 分析、数据可视化和 SQLit
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
 
 微信 `AIPMAndy`（备注「jobskill」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
@@ -617,3 +617,7 @@ v0.1 已完成申请追踪、看板界面、AI 分析、数据可视化和 SQLit
 - [Grok Bot 中文攻略](https://aipmandy.github.io/grok-bot-handbook/)：AI Agent 中文教程
 
 <!-- andy-author-card:end -->
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
